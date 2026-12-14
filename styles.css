@@ -1,0 +1,183 @@
+body {
+  font-family: -apple-system, BlinkMacSystemFont, Segoe UI, 'Roboto', Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  margin: 0;               /* removes the white border around the page */
+  min-height: 100vh;       /* page is at least as tall as the window */
+  display: flex;
+  flex-direction: column; 
+}
+
+
+.header{
+    background-color: #1F2937;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;         
+    padding: 16px;
+}
+
+.left-links ul {
+  display: flex;
+  gap: 20px;
+  color: gray;
+}
+
+.subsec1{
+    flex: 1;    
+}
+
+.logo{
+  font-size: 24px;
+  color: #F9FAF8;
+}
+
+.section1{
+  display: flex;
+  gap: 50px;
+  background-color: #1F2937;
+  color: white;
+  align-items: center;
+  justify-content: space-between;
+  gap: 50px;
+  padding: 100px 200px; 
+}
+
+
+button{
+  background-color: #3882F6;
+  color: white;
+  padding: 12px 32px;
+  border-radius: 8px;
+  border: none;
+  font-weight: 700;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 20px;
+}
+
+.text {
+  color: #E5E7EB;
+  font-size: 18px;
+}
+
+.image{
+  flex: 1;                   
+  height: 300px;
+  background-color: #6B7280;
+  color: #E5E7EB;
+  display: flex;
+  align-items: center;       
+  justify-content: center;   
+}
+
+.title{
+  color: #F9FAF8;
+  font-weight: 900;
+  font-size: 48px;
+}
+
+.section3{
+  background-color: #E5E7EB;
+  color: #1F2937;
+}
+
+.quote{
+  font-weight: 300;
+  font-style: italic;
+  font-size: 36px;
+}
+
+.subsec3{
+  margin: 175px;
+}
+
+.subheader{
+  font-weight: 900;
+  font-size: 36px;
+  color: #1F2937;
+}
+
+.section2{
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  align-items: center;
+  margin-top: 80px;
+  margin-bottom: 80px;
+}
+
+.cards{
+  display: flex;
+  gap: 60px;
+  margin-top: 30px
+}
+
+.section2 .container {
+  width: 200px;
+  text-align: center;
+  color: #6B7280;
+}
+
+.box {
+  width: 200px;
+  height: 200px;
+  border: 4px solid #3B82F6;
+  border-radius: 24px;
+  box-sizing: border-box;
+  margin-bottom: 8px;
+}
+
+.author{
+  font-weight: bold;
+  color: black;
+  font-size: 20px;
+}
+
+.subsec4{
+  background-color: #3882F6;
+  width: 800px;
+  height: 100px;
+  display: flex;
+  gap: 200px;
+  color: white;
+  border-radius: 6px;
+}
+
+.container{
+  margin: auto;
+}
+
+.call{
+  font-weight: bold;
+  font-size: 26px;
+}
+
+.section4{
+  display: flex;
+  justify-content: center;
+  align-content: center;
+  margin-top: 80px;
+  margin-bottom: 80px;
+}
+
+.footer{
+    background-color: #1F2937;
+    color: white;
+    padding: 16px;
+    margin-top: auto;
+    text-align: center;
+}
+
+
+ul
+{
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+a{
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+}
